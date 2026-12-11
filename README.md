@@ -29,8 +29,8 @@ Here are some ideas to get you started:
 <!-- steam-box start -->
 #### <a href="https://gist.github.com/263028e406af0de9bb0d13ead1196af2" target="_blank">🎮 最近我在玩…</a>
 ```text
-🔫 Counter-Strike 2                  🕘 31 hrs 28 mins
-🎮 Chill with You Lo-Fi Story        🕘 17 hrs 24 mins
+🔫 Counter-Strike 2                  🕘 32 hrs 36 mins
+🎮 Chill with You Lo-Fi Story        🕘 18 hrs 52 mins
 🎮 Prince of Persia The Lost Crown   🕘 2 hrs 57 mins
 ```
 <!-- Powered by https://github.com/YouEclipse/steam-box . -->
